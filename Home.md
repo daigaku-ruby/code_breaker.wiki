@@ -13,7 +13,7 @@ It uses [Parser](https://github.com/whitequark/parser) under the hood to break s
 
 Local variables:  
 ```ruby
-CodeBreaker.parse("breakfast = 'Ham and backon'.upcase + 'Nom, nom!'")
+CodeBreaker.parse("breakfast = 'Ham and eggs'.upcase + 'Nom, nom!'")
 # => {:lvasgn=>[:breakfast, [String, :upcase, :+, String]]} 
 ```
 
