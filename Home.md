@@ -5,6 +5,10 @@ It uses [Parser](https://github.com/whitequark/parser) under the hood to break s
 
 ## Examples
 
+* [Variable Assignment](#variable-assignment)
+
+***
+
 ### Variable Assignment
 
 Local variables:  
