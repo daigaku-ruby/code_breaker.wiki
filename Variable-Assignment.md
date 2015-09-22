@@ -1,4 +1,4 @@
-## Variable Assignment
+## Examples
 
 Local variables:  
 ```ruby
